@@ -1,0 +1,32 @@
+erDiagram
+    USERS ||--o{ TRAJETS : propose
+    AGENCES ||--o{ TRAJETS : depart
+    AGENCES ||--o{ TRAJETS : arrivee
+
+    USERS {
+        int id PK
+        string nom
+        string prenom
+        string telephone
+        string email
+        string password_hash
+        string role
+        datetime created_at
+    }
+
+    AGENCES {
+        int id PK
+        string ville
+    }
+
+    TRAJETS {
+        int id PK
+        int user_id FK
+        int agence_depart_id FK
+        int agence_arrivee_id FK
+        datetime date_heure_depart
+        datetime date_heure_arrivee
+        int nombre_places_total
+        int nombre_places_disponibles
+        datetime created_at
+    }

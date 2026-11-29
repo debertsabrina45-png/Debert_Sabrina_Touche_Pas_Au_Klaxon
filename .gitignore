@@ -1,0 +1,24 @@
+
+# Dépendances PHP
+/vendor/
+
+# Dépendances JavaScript
+/node_modules/
+
+# Fichiers d'environnement et secrets
+.env
+.env.*
+
+# Fichiers temporaires
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Fichiers générés par les tests
+.phpunit.cache/
+.phpstan/
+
+# Fichiers temporaires de l'éditeur
+.vscode/
+*.map

@@ -1,0 +1,24 @@
+
+/**
+ * Styles principaux de l'application
+ * TOUCHE PAS AU KLAXON
+ *
+ * Palette définie dans le cahier des charges.
+ */
+
+// Chargement des fonctions Bootstrap
+@import "../../node_modules/bootstrap/scss/functions";
+
+// Personnalisation des variables Bootstrap
+$primary: #0074c7;
+$secondary: #384050;
+$success: #82b864;
+$danger: #cd2c2e;
+$light: #f1f8fc;
+$dark: #00497c;
+
+$body-bg: #f1f8fc;
+$body-color: #384050;
+
+// Chargement de Bootstrap avec les variables personnalisées
+@import "../../node_modules/bootstrap/scss/bootstrap";

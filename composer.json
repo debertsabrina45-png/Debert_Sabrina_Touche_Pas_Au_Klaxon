@@ -1,0 +1,31 @@
+
+{
+    "name": "debert/touche-pas-au-klaxon",
+    "description": "Application intranet de covoiturage entre les agences",
+    "type": "project",
+    "require": {
+        "php": "^8.3"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "classmap": [
+            "app/"
+        ]
+    },
+    "autoload-dev": {
+        "classmap": [
+            "tests/"
+        ]
+    },
+    "scripts": {
+        "analyse": "phpstan analyse app --level=5",
+        "test": "phpunit tests"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}

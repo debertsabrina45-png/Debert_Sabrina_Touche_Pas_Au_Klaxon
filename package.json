@@ -1,0 +1,13 @@
+
+{
+  "scripts": {
+    "build:css": "sass --no-source-map --style=compressed public/scss/app.scss public/css/app.css",
+    "watch:css": "sass --no-source-map --watch public/scss/app.scss:public/css/app.css"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8"
+  },
+  "devDependencies": {
+    "sass": "^1.108.2"
+  }
+}
